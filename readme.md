@@ -22,12 +22,12 @@ precisely what commands players can see and use.
 <b>Compatible versions</b>: 1.13+
 
 <b>Compatible software</b>:
-- Bukkit-based servers (Spigot, Paper, Airplane, Purpur, etc)
+- Bukkit-based servers (Spigot, Paper, Purpur, etc)
 - Waterfall (NOT Bungeecord!)
 - Velocity
 
-[Download latest release](https://github.com/YouHaveTrouble/CommandWhitelist/releases/latest)
+[Download latest release](https://modrinth.com/plugin/commandwhitelist/versions)
 
 Having some issues? Make sure to check out <a href="https://github.com/YouHaveTrouble/CommandWhitelist/wiki">Plugin Wiki</a>.
 
-Found a bug or you think plugin is missing an important feature? <a href="https://github.com/YouHaveTrouble/CommandWhitelist/issues">Create an issue</a>.
+Found a bug, or you think plugin is missing an important feature? <a href="https://github.com/YouHaveTrouble/CommandWhitelist/issues">Create an issue</a>.
